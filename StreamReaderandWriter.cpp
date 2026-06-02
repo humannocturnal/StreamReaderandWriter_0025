@@ -17,6 +17,12 @@ int main ()
     //unlimited loop untuk menulis file
     while (true)
     {
-
+        cout << "- ";
+        //menadapat setiap karakter dalam satu baris
+        getline(cin, baris);
+        //kondisi false jika baris hanya berisi huruf q
+        if (baris == "q") break;
+        //menulis dan memasukkan nilai dari variabel baris kedalam file
+        outfile << baris << endl;
     }
 }
