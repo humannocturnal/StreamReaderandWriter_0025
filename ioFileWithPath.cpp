@@ -13,7 +13,7 @@ int main ()
     cin >> NamaFile;
 
     //membuat file dalam mode menulis
-    ofstream file(NamaFile);
+    ofstream outfile;
     //menunjuk ke sebuah nama file dengan ekstensi .txt
     outfile.open(NamaFile + ".txt", ios::out);
 
@@ -43,6 +43,15 @@ int main ()
     //kondisi jika file ada 
     if (infile.is_open())
     {
-        
+        //perulangan untuk menampilkan setiap baris 
+        while (getline(infile, baris))
+        {
+            cout << "- " << baris << endl;
+        }
+        //menutup file apabila telah selesai diloop
+        infile.close();
     }
+
+    else cout << "Unable to open file";
+    return 0;
 }
