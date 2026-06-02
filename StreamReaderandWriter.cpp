@@ -13,4 +13,10 @@ int main ()
 
     //menunjuk kesebuah nama file 
     outfile.open("contohfile.txt");
+
+    //unlimited loop untuk menulis file
+    while (true)
+    {
+
+    }
 }
